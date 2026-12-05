@@ -55,6 +55,12 @@ export const PAGES = {
       'So funktioniert VocabTrack: klasseninternes Vokabellernen, bei dem Lehrkräfte und Schüler gemeinsam in einer App arbeiten.',
     noindex: true,
   },
+  '/preise': {
+    title: 'Preise – VocabTrack, die Vokabel-App für Klassen',
+    description:
+      'Für Lehrkräfte kostenlos, für Schüler 7,99 € im Jahr pro Sprache, jede weitere Sprache 3,99 €. Finanzierung über Eltern, Schulbudget, Förderverein oder den DigitalPakt 2.0.',
+    sitemap: true,
+  },
   '/konto-loeschen': {
     title: 'Konto löschen – VocabTrack',
     description: 'So löschst du dein Konto bei VocabTrack.',

@@ -50,6 +50,9 @@ export default function Nav() {
         <Link to="/wissenschaft" className="nav-link">
           Wissenschaft
         </Link>
+        <Link to="/preise" className="nav-link">
+          Preise
+        </Link>
         <Link to="/schulen" className="nav-link">
           Kontakt aufnehmen
         </Link>
@@ -80,6 +83,9 @@ export default function Nav() {
         </Link>
         <Link to="/wissenschaft" className="nav-mobile-link" onClick={() => setOpen(false)}>
           Wissenschaft
+        </Link>
+        <Link to="/preise" className="nav-mobile-link" onClick={() => setOpen(false)}>
+          Preise
         </Link>
         <Link to="/schulen" className="nav-mobile-link" onClick={() => setOpen(false)}>
           Kontakt aufnehmen
