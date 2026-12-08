@@ -1,1 +1,3 @@
 dist-ssr
+.vercel
+.env*

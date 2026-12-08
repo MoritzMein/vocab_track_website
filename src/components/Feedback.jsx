@@ -1,5 +1,5 @@
-import { useForm, ValidationError } from '@formspree/react'
 import { useState } from 'react'
+import { useKontaktForm, ValidationError, SpamFalle } from '../lib/useKontaktForm'
 import './Feedback.css'
 
 const CATEGORIES = [
@@ -10,7 +10,7 @@ const CATEGORIES = [
 ]
 
 export default function Feedback() {
-  const [state, handleSubmit] = useForm('mqegrpgg')
+  const [state, handleSubmit] = useKontaktForm('feedback')
   const [category, setCategory] = useState('')
   const [submitAttempted, setSubmitAttempted] = useState(false)
 
@@ -21,7 +21,7 @@ export default function Feedback() {
     try {
       await handleSubmit(e.target)
     } catch (err) {
-      console.error('Formspree submit error:', err)
+      console.error('Fehler beim Senden:', err)
     }
   }
 
@@ -48,6 +48,7 @@ export default function Feedback() {
         </p>
 
         <form onSubmit={onSubmit} className="feedback-form">
+          <SpamFalle />
           <div className="feedback-categories">
             {CATEGORIES.map((cat) => (
               <button

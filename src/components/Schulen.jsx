@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { useForm, ValidationError } from '@formspree/react'
+import { useKontaktForm, ValidationError, SpamFalle } from '../lib/useKontaktForm'
 import './Schulen.css'
 
 const LOESUNG_CARDS = [
@@ -19,7 +19,7 @@ const LOESUNG_CARDS = [
 ]
 
 export default function Schulen() {
-  const [state, handleSubmit] = useForm('mqegrpgg')
+  const [state, handleSubmit] = useKontaktForm('schulen')
   const { hash } = useLocation()
 
   // Mit #anfrage direkt zum Formular springen
@@ -78,6 +78,7 @@ export default function Schulen() {
       <section className="schulen-section" id="anfrage">
         <h2>Interesse? Schreiben Sie uns.</h2>
         <form className="schulen-form" onSubmit={handleSubmit}>
+          <SpamFalle />
           <input
             className="schulen-input"
             type="text"
