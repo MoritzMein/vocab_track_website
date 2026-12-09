@@ -21,7 +21,7 @@ const STATIONS = [
   {
     date: 'Schuljahr 2026/27',
     title: 'Pilotprojekt an einem Gymnasium',
-    text: 'Seit dem neuen Schuljahr läuft VocabTrack als Pilotprojekt an einem Gymnasium in NRW.',
+    text: 'Seit dem neuen Schuljahr läuft VocabTrack als Pilotprojekt am Gymnasium Petrinum Dorsten.',
     cta: { label: 'Mehr erfahren', to: '/pilotprojekt' },
   },
   {
@@ -31,7 +31,7 @@ const STATIONS = [
     future: true,
     cta: { label: 'Jetzt Kontakt aufnehmen', to: '/schulen#anfrage' },
     image: '/schulen-illustration.svg',
-    alt: 'Deutschlandkarte mit der Schule in NRW, an der VocabTrack läuft, und Orten, die dazukommen',
+    alt: 'Deutschlandkarte mit dem Gymnasium Petrinum Dorsten, an dem VocabTrack läuft, und Orten, die dazukommen',
   },
 ]
 

@@ -16,9 +16,9 @@ export const PAGES = {
     sitemap: true,
   },
   '/pilotprojekt': {
-    title: 'Pilotprojekt: VocabTrack an einem Gymnasium in NRW',
+    title: 'Pilotprojekt: VocabTrack am Gymnasium Petrinum Dorsten',
     description:
-      'VocabTrack im Klassenverband: Auswertung der ersten fünf Wochen in einem Englischkurs der Einführungsphase mit 20 Schülern an einem Gymnasium in NRW.',
+      'VocabTrack im Klassenverband: Auswertung der ersten fünf Wochen in einem Englischkurs der Einführungsphase mit 20 Schülern am Gymnasium Petrinum Dorsten.',
     sitemap: true,
   },
   '/schulen': {

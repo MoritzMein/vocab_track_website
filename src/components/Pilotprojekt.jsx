@@ -41,7 +41,7 @@ export default function Pilotprojekt() {
     <main className="pilot page-enter">
       <header className="pilot-header">
         <p className="pilot-brand"><span>Pilotprojekt</span></p>
-        <h1>VocabTrack an einem Gymnasium in NRW</h1>
+        <h1>VocabTrack am Gymnasium Petrinum Dorsten</h1>
         <p className="pilot-intro">
           Seit dem Schuljahr 2026/27 läuft VocabTrack als Pilotprojekt in einem Englischkurs der Einführungsphase mit 20 Schülern. Hier ist die Auswertung der ersten fünf Wochen.
         </p>

@@ -25,7 +25,7 @@ export default function Wissenschaft() {
           zeigen, wie ein Wort im echten Satz verwendet wird. Spiele und Belohnungen sind solide belegt, vor allem für die
           Motivation. Für den Lernerfolg selbst ist die Studienlage dort gemischter. Wie das
           im echten Unterricht aussieht, zeigt unser{' '}
-          <Link to="/pilotprojekt" className="wiss-intro-link">Pilotprojekt an einem Gymnasium in NRW</Link>.
+          <Link to="/pilotprojekt" className="wiss-intro-link">Pilotprojekt am Gymnasium Petrinum Dorsten</Link>.
         </p>
         <p className="wiss-stand">
           Stand: November 2026 · Alle Quellen über Crossref bzw. Verlagsseiten geprüft (Autoren, Jahr, Journal, Seiten, DOI)
