@@ -9,6 +9,7 @@ const LANGUAGES = [
   { icon: '/languages/englisch.svg', name: 'Englisch' },
   { icon: '/languages/franzoesisch.svg', name: 'Französisch' },
   { icon: '/languages/spanisch.svg', name: 'Spanisch' },
+  { icon: '/languages/niederlaendisch.svg', name: 'Niederländisch' },
   { icon: '/languages/latein.svg', name: 'Latein', wide: true },
 ]
 

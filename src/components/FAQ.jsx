@@ -16,7 +16,7 @@ const FAQS = [
   },
   {
     q: 'Welche Sprachen gibt es?',
-    a: 'Englisch, Französisch, Spanisch und Latein.',
+    a: 'Englisch, Französisch, Spanisch, Niederländisch und Latein.',
   },
   {
     q: 'Kann man mit VocabTrack Vokabeltests schreiben?',
