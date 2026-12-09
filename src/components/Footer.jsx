@@ -9,8 +9,8 @@ export default function Footer() {
       </Link>
       <nav className="footer-links" aria-label="Rechtliches und Kontakt">
         <Link to="/feedback">Feedback</Link>
-        <a href="/impressum.pdf" target="_blank" rel="noopener noreferrer">Impressum</a>
-        <a href="/datenschutzerklaerung.pdf" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>
+        <Link to="/impressum">Impressum</Link>
+        <Link to="/datenschutz">Datenschutzerklärung</Link>
       </nav>
     </footer>
   )

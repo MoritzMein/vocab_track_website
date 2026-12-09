@@ -100,8 +100,8 @@ export default function Feedback() {
           </button>
           <p className="form-privacy">
             Deine Angaben verwenden wir nur, um dein Feedback zu bearbeiten. Das Formular wird über
-            den Dienst Formspree übermittelt. Mehr dazu in der{' '}
-            <a href="/datenschutzerklaerung.pdf" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>.
+            unsere eigene Serverfunktion per E-Mail an uns weitergeleitet. Mehr dazu in der{' '}
+            <a href="/datenschutz" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>.
           </p>
 
           {state.errors && (Array.isArray(state.errors) ? state.errors.length > 0 : Object.keys(state.errors).length > 0) && (

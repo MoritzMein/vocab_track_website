@@ -14,6 +14,8 @@ import Pilotprojekt from './components/Pilotprojekt'
 import Wissenschaft from './components/Wissenschaft'
 import Konzept from './components/Konzept'
 import Preise from './components/Preise'
+import Impressum from './components/Impressum'
+import Datenschutz from './components/Datenschutz'
 
 // Beim Vorrendern auf dem Server gibt es kein Layout, dort reicht useEffect
 const useBrowserLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect
@@ -56,6 +58,8 @@ function App() {
         <Route path="/wissenschaft" element={<Wissenschaft />} />
         <Route path="/konzept" element={<Konzept />} />
         <Route path="/preise" element={<Preise />} />
+        <Route path="/impressum" element={<Impressum />} />
+        <Route path="/datenschutz" element={<Datenschutz />} />
       </Routes>
       <Footer />
     </>

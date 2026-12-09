@@ -31,7 +31,7 @@ export default function KontoLoeschen() {
         </p>
 
         <p className="konto-loeschen-contact">
-          Bei Fragen: <a href="mailto:vocab.track@gmail.com">vocab.track@gmail.com</a>
+          Bei Fragen: <a href="mailto:kontakt@vocab-track.com">kontakt@vocab-track.com</a>
         </p>
       </div>
     </section>

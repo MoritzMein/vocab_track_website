@@ -66,6 +66,14 @@ export const PAGES = {
     description: 'So löschst du dein Konto bei VocabTrack.',
     noindex: true,
   },
+  '/impressum': {
+    title: 'Impressum – VocabTrack',
+    description: 'Impressum von VocabTrack: Anbieter der App und der Website www.vocab-track.com, Kontakt und Verantwortliche.',
+  },
+  '/datenschutz': {
+    title: 'Datenschutzerklärung – VocabTrack',
+    description: 'Datenschutzerklärung von VocabTrack: welche Daten die App und die Website verarbeiten, zu welchem Zweck und welche Rechte Sie haben.',
+  },
 }
 
 export function pageMeta(pathname) {

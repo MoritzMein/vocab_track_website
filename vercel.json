@@ -1,7 +1,25 @@
 {
+  "regions": [
+    "fra1"
+  ],
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/impressum.pdf",
+      "destination": "/impressum",
+      "permanent": true
+    },
+    {
+      "source": "/datenschutzerklaerung.pdf",
+      "destination": "/datenschutz",
+      "permanent": true
+    }
+  ],
   "rewrites": [
-    { "source": "/((?!api/|.*\\.).*)", "destination": "/index.html" }
+    {
+      "source": "/((?!api/|.*\\.).*)",
+      "destination": "/index.html"
+    }
   ]
 }
