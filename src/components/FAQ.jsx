@@ -76,35 +76,26 @@ export default function FAQ() {
   )
 }
 
-// Antwort mit fester Pixelhöhe auf- und zuklappen. Das läuft auf dem iPhone flüssiger
-// als das Animieren der Rasterhöhe, weil der Text darin nicht ständig neu umbrechen muss.
+// Antwort auf- und zuklappen. Die Endhöhe steht sofort im Stil, die Animation läuft nur darüber:
+// So gibt es am Ende keinen Sprung, und beim schnellen Umschalten geht es von der aktuellen Höhe weiter.
 // Beim Vorrendern auf dem Server gibt es kein Layout, dort reicht useEffect
 const useBrowserLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect
 
 function Answer({ id, open, text }) {
   const ref = useRef(null)
-  const first = useRef(true)
+  const animation = useRef(null)
 
   useBrowserLayoutEffect(() => {
     const el = ref.current
-    if (first.current) {
-      first.current = false
-      return
-    }
-    const full = el.scrollHeight
-    if (open) {
-      el.style.height = '0px'
-      el.getBoundingClientRect() // Ausgangshöhe festschreiben, damit die Animation startet
-      el.style.height = `${full}px`
-    } else {
-      el.style.height = `${full}px`
-      el.getBoundingClientRect()
-      el.style.height = '0px'
-    }
-    // Nach dem Aufklappen wieder frei wachsen lassen (z. B. beim Drehen des Handys).
-    // Zeitgeber statt transitionend, weil das ohne Animation (reduzierte Bewegung) nie kommt.
-    const timer = setTimeout(() => { if (open) el.style.height = 'auto' }, 300)
-    return () => clearTimeout(timer)
+    const from = el.getBoundingClientRect().height
+    animation.current?.cancel()
+    el.style.height = open ? 'auto' : '0px'
+    const to = el.getBoundingClientRect().height
+    if (from === to || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    animation.current = el.animate(
+      { height: [`${from}px`, `${to}px`] },
+      { duration: 300, easing: 'cubic-bezier(0.4, 0, 0.2, 1)' },
+    )
   }, [open])
 
   return (

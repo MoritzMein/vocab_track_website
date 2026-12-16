@@ -67,17 +67,16 @@
 .faq-icon {
   flex: none;
   color: #a1a1a6;
-  transition: transform 0.25s ease;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .faq-item--open .faq-icon {
   transform: rotate(45deg);
 }
 
-/* Weiches Auf- und Zuklappen, Höhe setzt FAQ.jsx in Pixeln */
+/* Weiches Auf- und Zuklappen, die Höhe animiert FAQ.jsx */
 .faq-answer {
   overflow: hidden;
-  transition: height 0.25s ease;
 }
 
 .faq-answer p {
@@ -110,8 +109,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .faq-item,
-  .faq-icon,
-  .faq-answer {
+  .faq-icon {
     transition: none;
   }
 }
