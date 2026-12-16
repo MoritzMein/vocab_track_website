@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { mountLehrerIllustration } from '../illustrations/lehrerIllustration'
 import FAQ from './FAQ'
+import Lehrerzitate from './Lehrerzitate'
 import './Home.css'
 
 const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.vocabtrack.app'
@@ -138,6 +139,8 @@ export default function Home() {
           )}
         </section>
       ))}
+
+      <Lehrerzitate />
 
       <FAQ />
     </main>

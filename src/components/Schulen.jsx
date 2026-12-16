@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { useKontaktForm, ValidationError, SpamFalle } from '../lib/useKontaktForm'
+import { Zitat } from './Lehrerzitate'
 import './Schulen.css'
 
 const LOESUNG_CARDS = [
@@ -73,6 +74,15 @@ export default function Schulen() {
         <p className="schulen-pilot-short">
           Wir stellen VocabTrack an Ihrer Schule vor. Danach testen Sie die App zwei Monate kostenlos in einigen Kursen und entscheiden erst dann.
         </p>
+      </section>
+
+      <section className="schulen-section" aria-label="Stimme aus dem Unterricht">
+        <Zitat
+          text="Ich kann passend zum Unterricht gezielt Vokabeln bereitstellen und die App übernimmt vieles, was mich sonst viel Zeit kosten würde […]."
+          name="Frau Hönekop"
+          fach="Englisch"
+          icon="/languages/englisch.svg"
+        />
       </section>
 
       <section className="schulen-section" id="anfrage">

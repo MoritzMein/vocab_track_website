@@ -1,0 +1,173 @@
+/* Lehrerzitate: erstes Zitat groß über die volle Breite, die anderen darunter nebeneinander */
+.zitate {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 96px 48px 0;
+}
+
+.zitate-heading {
+  font-size: clamp(36px, 4vw, 56px);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -2px;
+  color: #0a0a0a;
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.zitate-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  list-style: none;
+}
+
+.zitate-list > :first-child {
+  grid-column: 1 / -1;
+}
+
+/* Karte im Stil der Store-Buttons */
+.zitat {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  height: 100%;
+  padding: 28px;
+  background-color: #fff;
+  border: 2px solid #e3e3e3;
+  border-radius: 20px;
+  box-shadow: 0 4px 0 #e3e3e3;
+}
+
+.zitat blockquote {
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: #0a0a0a;
+}
+
+.zitate-list > :first-child .zitat {
+  padding: 36px;
+}
+
+.zitate-list > :first-child blockquote {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: -0.4px;
+}
+
+.zitat figcaption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.zitat figcaption img {
+  flex: none;
+}
+
+.zitat-name,
+.zitat-fach {
+  display: block;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.zitat-name {
+  font-weight: 700;
+  color: #0a0a0a;
+}
+
+.zitat-fach {
+  color: #6e6e73;
+}
+
+/* Textmarker in Himmelblau: läuft von links nach rechts durch, auch über Zeilenumbrüche */
+.zitat-marker {
+  background: linear-gradient(to bottom, transparent 45%, #BFDFF8 45%) no-repeat;
+  background-size: 0% 100%;
+  border-radius: 2px;
+  transition: background-size 0.6s ease;
+}
+
+.zitate-item--aktiv .zitat-marker {
+  background-size: 100% 100%;
+}
+
+.zitate-list .zitat {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Nur mit Maus: auf dem Handy bleibt :hover nach dem Tippen hängen */
+@media (hover: hover) {
+  .zitate-list .zitat:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 0 #e3e3e3;
+  }
+
+  .zitat:hover .zitat-marker {
+    background-size: 100% 100%;
+  }
+}
+
+/* Reduzierte Bewegung: Markierung ist ohne Animation immer da */
+@media (prefers-reduced-motion: reduce) {
+  .zitate-list .zitat,
+  .zitate-list .zitat:hover {
+    transform: none;
+    transition: none;
+  }
+
+  .zitat-marker {
+    background-size: 100% 100%;
+    transition: none;
+  }
+}
+
+.zitate-link {
+  display: block;
+  width: fit-content;
+  margin: 32px auto 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #6e6e73;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.zitate-link:hover {
+  color: #0a0a0a;
+}
+
+@media (max-width: 768px) {
+  .zitate {
+    padding: 64px 20px 0;
+  }
+
+  .zitate-heading {
+    letter-spacing: -1px;
+    margin-bottom: 32px;
+  }
+
+  .zitate-list {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .zitat,
+  .zitate-list > :first-child .zitat {
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .zitat blockquote {
+    font-size: 16px;
+  }
+
+  .zitate-list > :first-child blockquote {
+    font-size: 18px;
+  }
+}
